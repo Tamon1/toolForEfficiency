@@ -1,0 +1,28 @@
+# Web 框架（做接口 or 简单网页）
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# HTTP 请求
+requests==2.31.0
+
+# HTML 解析
+beautifulsoup4==4.12.3
+lxml==5.2.1
+
+# 数据处理
+pandas==2.2.2
+
+# 生成 Excel
+openpyxl==3.1.2
+
+# 生成 Word
+python-docx==1.1.0
+
+# URL 处理（其实标准库有，但这个更稳）
+tldextract==5.1.2
+
+# 可选：处理编码问题
+chardet==5.2.0
+
+# 用来打印日志
+loguru==0.7.2

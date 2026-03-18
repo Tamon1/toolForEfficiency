@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 输出文件（你的项目会生成）
+output/
+*.xlsx
+*.docx
+
+# 环境变量
+.env
